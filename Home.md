@@ -1,3 +1,3 @@
-Welcome to the twitterverse wiki!
-***
+Welcome to the **twitterverse** wiki!
+---
 Nothing to see here.
